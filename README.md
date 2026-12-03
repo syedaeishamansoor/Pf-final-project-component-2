@@ -1,1 +1,2 @@
 # Pf-final-project-component-2
+This program helps the user to plan a trip according to their budget. It allows user to choose from 4 destinations. Then the user enters the number of travelers and number of days. They can also select different activities to enjoy . the program calculates total expenses of trip which includes accommodation transportation food and activities. the total budget is then compared with user budget. This program also tells the user whether their trip is in budget or not. user can easily plan a trip easily using our program.
